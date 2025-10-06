@@ -1,7 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
   Alert,
-  ActivityIndicator,
   Keyboard,
   View,
   SafeAreaView,
@@ -477,16 +476,8 @@ const Login: React.FC = () => {
                 width={ButtonWidthTypes.Full}
                 size={ButtonSize.Lg}
                 onPress={onLogin}
-                label={
-                  loading ? (
-                    <ActivityIndicator
-                      size="small"
-                      color={colors.primary.inverse}
-                    />
-                  ) : (
-                    strings('login.unlock_button')
-                  )
-                }
+                label={strings('login.unlock_button')}
+                loading={loading}
               />
             </View>
 
